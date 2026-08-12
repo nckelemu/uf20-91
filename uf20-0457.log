@@ -1,0 +1,34 @@
+FRAGMENTS:
+0 1 0 1 0 1 1 0 X 1 1 1 0 1 1 0 1 0 0 X 
+0 0 0 1 0 1 0 1 0 1 1 1 1 1 0 1 1 0 0 0 
+
+############################ FINAL REPORT START ###################################
+Total Fragments  = 2
+Total Solutions  = 5
+Time taken for HKN Engine = 0.002301 seconds
+Time taken for Finalization of Fragments = 0.000013 seconds
+Total Time taken = 0.002314 seconds
+############################ FINAL REPORT END ######################################
+
+
+
+#####################################################################################################
+                              BRUTE FORCE CROSS CHECK FOR N = 20                                     
+#####################################################################################################
+0 0 0 1 0 1 0 1 0 1 1 1 1 1 0 1 1 0 0 0 	SOLUTION VERIFIED
+0 0 0 1 0 1 0 1 0 1 1 1 1 1 0 1 1 0 0 0 	MATCH FOUND in fragment 2	Embedded in only one fragment
+#####################################################################################################
+0 1 0 1 0 1 1 0 0 1 1 1 0 1 1 0 1 0 0 0 	SOLUTION VERIFIED
+0 1 0 1 0 1 1 0 X 1 1 1 0 1 1 0 1 0 0 X 	MATCH FOUND in fragment 1	Embedded in only one fragment
+#####################################################################################################
+0 1 0 1 0 1 1 0 0 1 1 1 0 1 1 0 1 0 0 1 	SOLUTION VERIFIED
+0 1 0 1 0 1 1 0 X 1 1 1 0 1 1 0 1 0 0 X 	MATCH FOUND in fragment 1	Embedded in only one fragment
+#####################################################################################################
+0 1 0 1 0 1 1 0 1 1 1 1 0 1 1 0 1 0 0 0 	SOLUTION VERIFIED
+0 1 0 1 0 1 1 0 X 1 1 1 0 1 1 0 1 0 0 X 	MATCH FOUND in fragment 1	Embedded in only one fragment
+#####################################################################################################
+0 1 0 1 0 1 1 0 1 1 1 1 0 1 1 0 1 0 0 1 	SOLUTION VERIFIED
+0 1 0 1 0 1 1 0 X 1 1 1 0 1 1 0 1 0 0 X 	MATCH FOUND in fragment 1	Embedded in only one fragment
+#####################################################################################################
+SOLUTION_COUNT = 5
+SAT

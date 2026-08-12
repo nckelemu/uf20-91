@@ -1,0 +1,21 @@
+FRAGMENTS:
+1 1 1 1 0 1 1 1 1 1 1 0 1 0 0 1 1 1 0 1 
+
+############################ FINAL REPORT START ###################################
+Total Fragments  = 1
+Total Solutions  = 1
+Time taken for HKN Engine = 0.001797 seconds
+Time taken for Finalization of Fragments = 0.000053 seconds
+Total Time taken = 0.001850 seconds
+############################ FINAL REPORT END ######################################
+
+
+
+#####################################################################################################
+                              BRUTE FORCE CROSS CHECK FOR N = 20                                     
+#####################################################################################################
+1 1 1 1 0 1 1 1 1 1 1 0 1 0 0 1 1 1 0 1 	SOLUTION VERIFIED
+1 1 1 1 0 1 1 1 1 1 1 0 1 0 0 1 1 1 0 1 	MATCH FOUND in fragment 1	Embedded in only one fragment
+#####################################################################################################
+SOLUTION_COUNT = 1
+SAT

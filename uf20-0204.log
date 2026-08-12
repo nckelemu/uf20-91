@@ -1,0 +1,48 @@
+FRAGMENTS:
+0 0 1 1 1 1 X 1 1 1 0 0 X 0 0 0 0 1 1 0 
+0 1 1 1 1 1 1 1 1 1 0 0 X 0 0 0 0 1 1 0 
+0 0 1 1 1 1 X 0 0 1 0 0 0 1 0 1 0 0 0 0 
+0 1 1 1 1 1 1 0 0 1 0 0 0 1 0 1 0 0 0 0 
+
+############################ FINAL REPORT START ###################################
+Total Fragments  = 4
+Total Solutions  = 9
+Time taken for HKN Engine = 0.001298 seconds
+Time taken for Finalization of Fragments = 0.000026 seconds
+Total Time taken = 0.001325 seconds
+############################ FINAL REPORT END ######################################
+
+
+
+#####################################################################################################
+                              BRUTE FORCE CROSS CHECK FOR N = 20                                     
+#####################################################################################################
+0 0 1 1 1 1 0 0 0 1 0 0 0 1 0 1 0 0 0 0 	SOLUTION VERIFIED
+0 0 1 1 1 1 X 0 0 1 0 0 0 1 0 1 0 0 0 0 	MATCH FOUND in fragment 3	Embedded in only one fragment
+#####################################################################################################
+0 0 1 1 1 1 0 1 1 1 0 0 0 0 0 0 0 1 1 0 	SOLUTION VERIFIED
+0 0 1 1 1 1 X 1 1 1 0 0 X 0 0 0 0 1 1 0 	MATCH FOUND in fragment 1	Embedded in only one fragment
+#####################################################################################################
+0 0 1 1 1 1 0 1 1 1 0 0 1 0 0 0 0 1 1 0 	SOLUTION VERIFIED
+0 0 1 1 1 1 X 1 1 1 0 0 X 0 0 0 0 1 1 0 	MATCH FOUND in fragment 1	Embedded in only one fragment
+#####################################################################################################
+0 0 1 1 1 1 1 0 0 1 0 0 0 1 0 1 0 0 0 0 	SOLUTION VERIFIED
+0 0 1 1 1 1 X 0 0 1 0 0 0 1 0 1 0 0 0 0 	MATCH FOUND in fragment 3	Embedded in only one fragment
+#####################################################################################################
+0 0 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 1 1 0 	SOLUTION VERIFIED
+0 0 1 1 1 1 X 1 1 1 0 0 X 0 0 0 0 1 1 0 	MATCH FOUND in fragment 1	Embedded in only one fragment
+#####################################################################################################
+0 0 1 1 1 1 1 1 1 1 0 0 1 0 0 0 0 1 1 0 	SOLUTION VERIFIED
+0 0 1 1 1 1 X 1 1 1 0 0 X 0 0 0 0 1 1 0 	MATCH FOUND in fragment 1	Embedded in only one fragment
+#####################################################################################################
+0 1 1 1 1 1 1 0 0 1 0 0 0 1 0 1 0 0 0 0 	SOLUTION VERIFIED
+0 1 1 1 1 1 1 0 0 1 0 0 0 1 0 1 0 0 0 0 	MATCH FOUND in fragment 4	Embedded in only one fragment
+#####################################################################################################
+0 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 1 1 0 	SOLUTION VERIFIED
+0 1 1 1 1 1 1 1 1 1 0 0 X 0 0 0 0 1 1 0 	MATCH FOUND in fragment 2	Embedded in only one fragment
+#####################################################################################################
+0 1 1 1 1 1 1 1 1 1 0 0 1 0 0 0 0 1 1 0 	SOLUTION VERIFIED
+0 1 1 1 1 1 1 1 1 1 0 0 X 0 0 0 0 1 1 0 	MATCH FOUND in fragment 2	Embedded in only one fragment
+#####################################################################################################
+SOLUTION_COUNT = 9
+SAT
